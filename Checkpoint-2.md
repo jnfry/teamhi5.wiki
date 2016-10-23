@@ -18,3 +18,5 @@ Silin Liu (@nilis640):
 - TargetDefenseAura.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
 - TargetIronSkin.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
 - TargetTauntAttack.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
+
+Josh Fry (@jnfry):
