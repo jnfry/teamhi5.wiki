@@ -18,4 +18,3 @@ Silin Liu (@nilis640):
 - TargetDefenseAura.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
 - TargetIronSkin.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
 - TargetForceAttack.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
-- Updated test ChampionsTest.java (in the package uq.deco2800.pyramidscheme.champions under the test folder.)
