@@ -17,4 +17,4 @@ Silin Liu (@nilis640):
 - TargetAnnihilate.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
 - TargetDefenseAura.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
 - TargetIronSkin.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
-- TargetForceAttack.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
+- TargetTauntAttack.java (in the package uq.deco2800.pyramidscheme.champions.abilities)
