@@ -1,7 +1,10 @@
 Checkpoint 2
 
 
-Jiaxuan li(Feisn): Images for champions，images for ability icons，all ability animations.
+Jiaxuan li(@Feisn):
+- 3 champion images（Osiris,Wadjet,Khepri)
+- 1 ability icons
+- 11 ability animations.
 
 Sanika Naik (@sanika97): 
 - 1 champion (fat tank)
