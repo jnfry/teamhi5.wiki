@@ -36,4 +36,4 @@ Josh Fry (@jnfry):
 
 - Implemented DuckDust integration in abilities to better balance and limit their use. Also added improved toString methods to abilities that were used for in-game tooltips:
 
-        `see to ability superclass and all inheriting abilities in uq.deco2800.pyramidscheme.champions.abilities`
+        `uq.deco2800.pyramidscheme.champions.abilities`
