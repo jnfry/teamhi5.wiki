@@ -29,7 +29,7 @@ Josh Fry (@jnfry):
 
         src.main.java.uq.deco2800.pyramidscheme.champions.ChampionCache.java
 
-- Refactoring and redesign of champion screen and its controller to read the contents of the champion cache and dynamically add them to the screen with 5 champions per line (background done by @liamsimpson):
+- Refactoring and redesign of champion screen and its controller to read the contents of the champion cache and dynamically add them to the screen with 5 champions per line (background done by @liamsimpson). Added a mouseover handler that adds a glow effect behind the currently hovered champion:
 
         src.main.java.uq.deco2800.pyramidscheme.controllers.championScreenController
         src.main.resources.resources.fxml.ChampionScreen.fxml
@@ -57,4 +57,11 @@ Josh Fry (@jnfry):
 - Added easter egg / useful dev tool to be known as `thereisnospoon` to the `basicMatchController` (implements @hugokawamata's `DuckDustPool.avatarState() method`. Typing `thereisnospoon` whilst in a match against AI will set your DuckDust cap to 100 , and refresh any dust you have used.
 
         src.main.java.uq.deco2800.pyramidscheme.controllers.BasicMatchController
+
+- Re-writing of wiki pages / documentation to suit the new method of creating champions and abilities. Collaborated with @lyndonmoore on the champion section of the game guide and updating the champion roster wiki page.
+
+        `https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Champions`
+        `https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Abilities`
+        `https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Game-Guide#section-six-champions-lyndonmoore-jnfry`
+        `https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Champion-Roster`
         
