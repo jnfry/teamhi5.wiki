@@ -65,3 +65,4 @@ Josh Fry (@jnfry):
         https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Game-Guide#section-six-champions-lyndonmoore-jnfry
         https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Champion-Roster
         
+- A range of sonar bug, vulnerability, and code smell fixes.
