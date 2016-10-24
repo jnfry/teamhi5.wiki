@@ -49,7 +49,12 @@ Josh Fry (@jnfry):
         src.test.java.uq.deco2800.pyramidscheme.champions.AbilityTest.java
         src.test.java.uq.deco2800.pyramidscheme.champions.ChampionCacheTest.java
 
-- Collaboration with @liamsimpson from team rocket to implement the appearance of a selected avatar in chat. Also added a game-wide listener for `TAB`, that would make chat appear no matter what screen you were on.
+- Collaboration with @liamsimpson from team rocket to implement the appearance of a selected avatar in chat. Also added a game-wide listener for `TAB`, that checks if you're logged in, makes chat appear if you are, no matter what screen you were on.
 
-        src.main.java.uq.deco2800.pyramidscheme.controllers.ChatRoomController: onChannelSelected(ChatChannel) method
+        src.main.java.uq.deco2800.pyramidscheme.controllers.ChatRoomController: onChannelSelected(ChatChannel) method for avatar changing
+        src.main.java.uq.deco2800.pyramidscheme.game.GameManager: chatRoomListener implementation
+
+- Added easter egg / useful dev tool to be known as `thereisnospoon` to the `basicMatchController` (implements @hugokawamata's `DuckDustPool.avatarState() method`. Typing `thereisnospoon` whilst in a match against AI will set your DuckDust cap to 100 , and refresh any dust you have used.
+
+        src.main.java.uq.deco2800.pyramidscheme.controllers.BasicMatchController
         
