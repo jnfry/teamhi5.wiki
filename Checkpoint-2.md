@@ -23,19 +23,33 @@ Josh Fry (@jnfry):
 - Redesign of champion images to include a thicker border and no background, for better integration with updated game backgrounds. Also resized a range of icons / champion images to combat the looming memory issues. See ticket #16
 - Refactoring of champion creation from the old format, to the new champions.xml format: 
 
-        resources.champions.xml
+        src.main.resources.champions.xml
 
 - Created a champion cache to perform a single load and storage of champions from champions.xml: 
 
-        uq.deco2800.pyramidscheme.champions.ChampionCache.java
+        src.main.java.uq.deco2800.pyramidscheme.champions.ChampionCache.java
 
 - Refactoring and redesign of champion screen and its controller to read the contents of the champion cache and dynamically add them to the screen with 5 champions per line (background done by @liamsimpson):
 
-        uq.deco2800.pyramidscheme.controllers.championScreenController
-        resources.fxml.ChampionScreen.fxml
+        src.main.java.uq.deco2800.pyramidscheme.controllers.championScreenController
+        src.main.resources.resources.fxml.ChampionScreen.fxml
 
-- Implemented DuckDust integration in abilities to better balance and limit their use. Also added improved toString methods to abilities that were used for in-game tooltips:
+- Implemented DuckDust integration in abilities to better balance and limit their use:
 
-        uq.deco2800.pyramidscheme.controllers.statemachine.AbilityNode.java
-        uq.deco2800.pyramidscheme.controllers.BasicMatchController.java
-        uq.deco2800.pyramidscheme.champions.abilities
+        src.main.java.uq.deco2800.pyramidscheme.controllers.statemachine.AbilityNode.java
+        src.main.java.uq.deco2800.pyramidscheme.controllers.BasicMatchController.java
+        src.main.java.uq.deco2800.pyramidscheme.champions.abilities
+
+- Added improved toString methods to abilities that were used for in-game tooltips and equality tests:
+
+        src.main.java.uq.deco2800.pyramidscheme.champions.abilities
+
+- Minor champion cache tests, as well as toString, getImagePath, and activateAbility tests for close to all abilities:
+
+        src.test.java.uq.deco2800.pyramidscheme.champions.AbilityTest.java
+        src.test.java.uq.deco2800.pyramidscheme.champions.ChampionCacheTest.java
+
+- Collaboration with @liamsimpson from team rocket to implement the appearance of a selected avatar in chat. Also added a game-wide listener for `TAB`, that would make chat appear no matter what screen you were on.
+
+        src.main.java.uq.deco2800.pyramidscheme.controllers.ChatRoomController: onChannelSelected(ChatChannel) method
+        
