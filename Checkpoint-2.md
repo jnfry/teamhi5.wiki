@@ -60,8 +60,8 @@ Josh Fry (@jnfry):
 
 - Re-writing of wiki pages / documentation to suit the new method of creating champions and abilities. Collaborated with @lyndonmoore on the champion section of the game guide and updating the champion roster wiki page.
 
-        `https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Champions`
-        `https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Abilities`
-        `https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Game-Guide#section-six-champions-lyndonmoore-jnfry`
-        `https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Champion-Roster`
+        https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Champions
+        https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Abilities
+        https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Game-Guide#section-six-champions-lyndonmoore-jnfry
+        https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Champion-Roster
         
