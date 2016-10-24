@@ -31,9 +31,11 @@ Josh Fry (@jnfry):
 
 - Refactoring and redesign of champion screen and its controller to read the contents of the champion cache and dynamically add them to the screen with 5 champions per line (background done by @liamsimpson):
 
-        `uq.deco2800.pyramidscheme.controllers.championScreenController` &&
-        `resources.fxml.ChampionScreen.fxml`
+        `uq.deco2800.pyramidscheme.controllers.championScreenController
+        resources.fxml.ChampionScreen.fxml`
 
 - Implemented DuckDust integration in abilities to better balance and limit their use. Also added improved toString methods to abilities that were used for in-game tooltips:
 
-        `uq.deco2800.pyramidscheme.champions.abilities`
+        `uq.deco2800.pyramidscheme.controllers.statemachine.AbilityNode.java
+        uq.deco2800.pyramidscheme.controllers.BasicMatchController.java
+        uq.deco2800.pyramidscheme.champions.abilities`
