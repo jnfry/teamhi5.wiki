@@ -34,7 +34,7 @@ Josh Fry (@jnfry):
         src.main.java.uq.deco2800.pyramidscheme.controllers.championScreenController
         src.main.resources.resources.fxml.ChampionScreen.fxml
 
-- Implemented DuckDust integration in abilities to better balance and limit their use:
+- Implemented DuckDust integration in abilities to better balance and limit their use (some minor collaboration with @email4nickp on improving ability integration with state machine):
 
         src.main.java.uq.deco2800.pyramidscheme.controllers.statemachine.AbilityNode.java
         src.main.java.uq.deco2800.pyramidscheme.controllers.BasicMatchController.java
