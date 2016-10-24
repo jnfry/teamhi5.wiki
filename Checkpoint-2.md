@@ -23,4 +23,7 @@ Josh Fry (@jnfry):
 - Redesign of champion images to include a thicker border and no background, for better integration with updated game backgrounds. Also resized a range of icons / champion images to combat the looming memory issues. See ticket #16
 - Refactoring of champion creation from the old format, to the new champions.xml format: `resources.champions.xml`
 - Created a champion cache to perform a single load and storage of champions from champions.xml: `uq.deco2800.pyramidscheme.champions.ChampionCache.java`
-- Refactoring of champion screen and its controller to read the contents of the champion cache and dynamically add them to the screen with 5 champions per line: * * uq.deco2800.pyramidscheme.controllers.championScreenController && )
+- Refactoring and redesign of champion screen and its controller to read the contents of the champion cache and dynamically add them to the screen with 5 champions per line (background done by @liamsimpson):
+
+    `uq.deco2800.pyramidscheme.controllers.championScreenController` &&
+    `resources.fxml.ChampionScreen.fxml`
