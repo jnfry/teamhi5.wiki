@@ -66,3 +66,5 @@ Josh Fry (@jnfry):
         https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/wiki/Champion-Roster
         
 - A range of sonar bug, vulnerability, and code smell fixes.
+
+- Opened ticket `https://github.com/UQdeco2800/deco2800-2016-pyramidscheme/issues/65` as a way for designers to post their mockups so that the game looks like a single unit, and not fragmented with a range of different styles.
